@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolha Seu Jogo!</title>
+    <!-- Vinculando o arquivo CSS externo -->
+     <script src="main.js"defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Escolha Seu Jogo! 🍎</h1>
+        <p>Qual será sua próxima aventura?</p>
+    </header>
+
+    <main class="games-grid">
+        <!-- Jogo da Velha -->
+        <div class="game-card">
+            <div class="icon-container tic-tac-toe">⭕</div>
+            <h3>Jogo da Velha</h3>
+            <p>Desafie um amigo neste clássico!</p>
+            <button class="play-btn" onclick="playGame('velha')">Jogar Agora!</button>
+        </div>
+
+        <!-- Memória -->
+        <div class="game-card">
+            <div class="icon-container memory">🧠</div>
+            <h3>Memória</h3>
+            <p>Encontre os pares e treine seu cérebro</p>
+            <button class="play-btn" onclick="playGame('memoria')">Jogar Agora!</button>
+        </div>
+
+        <!-- Cobrinha -->
+        <div class="game-card">
+            <div class="icon-container snake">🐍</div>
+            <h3>Cobrinha</h3>
+            <p>Coma as maçãs sem bater nas paredes!</p>
+            <button class="play-btn" onclick="playGame('cobrinha')">Jogar Agora!</button>
+        </div>
+
+        <!-- 2048 -->
+        <div class="game-card">
+            <div class="icon-container game-2048">🔢</div>
+            <h3>2048</h3>
+            <p>Combine os números até chegar no 2048</p>
+            <button class="play-btn" onclick="playGame('2048')">Jogar Agora!</button>
+        </div>
+
+        <!-- Quiz Divertido -->
+        <div class="game-card">
+            <div class="icon-container quiz">❓</div>
+            <h3>Quiz Divertido</h3>
+            <p>Teste seus conhecimentos de forma divertida</p>
+            <button class="play-btn" onclick="playGame('quiz')">Jogar Agora!</button>
+        </div>
+
+        <!-- Quebra-Cabeça -->
+        <div class="game-card">
+            <div class="icon-container puzzle">🧩</div>
+            <h3>Quebra-Cabeça</h3>
+            <p>Resolva o puzzle deslizante</p>
+            <button class="play-btn" onclick="playGame('quebracabeca')">Jogar Agora!</button>
+        </div>
+    </main>
+
+    <script>
+        // Função JavaScript para interatividade dos botões
+        function playGame(gameName) {
+            alert("Iniciando o jogo: " + gameName);
+            // Para redirecionar no futuro: window.location.href = gameName + ".html";
+        }
+    </script>
+
+</body>
+</html>

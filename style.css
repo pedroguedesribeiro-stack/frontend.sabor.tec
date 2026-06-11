@@ -1,0 +1,130 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff9fe;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    color: #b512b5;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+header p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+/* Grade de Cards (Responsiva) */
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    width: 100%;
+}
+
+/* Estilo do Card */
+.game-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(181, 18, 181, 0.05), 0 2px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(181, 18, 181, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(181, 18, 181, 0.12);
+}
+
+/* Ícones dos Cards */
+.icon-container {
+    width: 70px;
+    height: 70px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Cores específicas dos ícones (Gradientes) */
+.tic-tac-toe { background: linear-gradient(135deg, #00c6ff, #0072ff); }
+.memory { background: linear-gradient(135deg, #f857a6, #ff5858); }
+.snake { background: linear-gradient(135deg, #11998e, #38ef7d); }
+.game-2048 { background: linear-gradient(135deg, #ff9900, #ff5e62); }
+.quiz { background: linear-gradient(135deg, #ec008c, #fc6767); }
+.puzzle { background: linear-gradient(135deg, #7f00ff, #e100ff); }
+
+/* Textos do Card */
+.game-card h3 {
+    color: #3b0066;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.game-card p {
+    color: #777;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    line-height: 1.4;
+    min-height: 40px; /* Mantém os botões alinhados horizontalmente */
+}
+
+/* Botão Jogar Agora */
+.play-btn {
+    background: linear-gradient(90deg, #bd19bd, #e024a1);
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    justify-content: center;
+    transition: opacity 0.2s ease;
+}
+
+.play-btn:hover {
+    opacity: 0.9;
+}
+
+.play-btn::before {
+    content: "🤍";
+    font-size: 0.9rem;
+}
